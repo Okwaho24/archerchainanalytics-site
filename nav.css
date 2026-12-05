@@ -11,7 +11,7 @@
 .nav-panel {
   display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
   z-index: 50; min-width: 320px; margin-top: 14px; padding: 18px 22px;
-  background: var(--bg-secondary, #1c1a14); border: 1px solid var(--accent-primary, #c5a16f);
+  background: var(--bg-secondary, #000000); border: 1px solid var(--accent-primary, #c5a16f);
   text-align: left; text-transform: none; letter-spacing: 0.5px; font-size: 0.8rem;
 }
 .nav-dd.open .nav-panel { display: block; }
@@ -34,7 +34,7 @@
 .prod-desc { color: var(--accent-secondary, #94846a); font-size: 0.8rem; margin-top: 2px; }
 .prod-actions { display: flex; gap: 10px; flex-shrink: 0; }
 .prod-link { font-size: 0.7rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-primary, #d6cfbe); text-decoration: none; border: 1px solid var(--accent-primary, #c5a16f); padding: 6px 12px; }
-.prod-link:hover { color: var(--bg-primary, #0d0c09); background: var(--accent-primary, #c5a16f); }
+.prod-link:hover { color: var(--bg-primary, #000000); background: var(--accent-primary, #c5a16f); }
 @media (max-width: 720px) { .prod-row { flex-direction: column; align-items: flex-start; } }
 /* product screenshots */
 figure.shot { margin: 0; }
