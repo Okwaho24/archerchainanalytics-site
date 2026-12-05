@@ -9,3 +9,6 @@ body{-webkit-font-smoothing:antialiased;font-weight:400}
 .brand-motto{letter-spacing:.7em;color:#94846a}
 .ticker-item .price{font-variant-numeric:tabular-nums}
 code,pre,kbd,samp{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+
+/* Top nav: spread items evenly across the full width on desktop. */
+@media (min-width:721px){.nav-container{justify-content:space-evenly}}
