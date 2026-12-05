@@ -122,6 +122,21 @@
 
             <p>Read that twice if you run anything with leverage, margin, or financing. It is the earliest possible stage: no rule text, just questions. Comments are open until December 14.</p>
 
+            <figure class="billboard">
+                <video id="rapax-billboard" autoplay muted loop playsinline preload="metadata" poster="media/rapax-test-purchase-poster.jpg" aria-label="Screen recording of a $1.00 RaPaX test purchase, from checkout to download">
+                    <source src="media/rapax-test-purchase.mp4" type="video/mp4">
+                </video>
+                <figcaption>RaPaX test purchase, $1.00: checkout, payment, confirmation, download. A test transaction, not a customer sale. Personal details masked.</figcaption>
+            </figure>
+            <script>
+                (function () {
+                    var v = document.getElementById('rapax-billboard');
+                    if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                        v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', '');
+                    }
+                })();
+            </script>
+
             <h2>The Deadline Stack</h2>
 
             <p>Four federal comment windows are open at once:</p>

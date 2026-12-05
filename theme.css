@@ -12,3 +12,8 @@ code,pre,kbd,samp{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,
 
 /* Top nav: spread items evenly across the full width on desktop. */
 @media (min-width:721px){.nav-container{justify-content:space-evenly}}
+
+/* Billboard video between article paragraphs. */
+figure.billboard{margin:36px 0;padding:0}
+figure.billboard video{display:block;width:100%;height:auto;background:#0d0c09;border:1px solid var(--accent-primary,#c5a16f)}
+figure.billboard figcaption{margin-top:10px;font-size:.75rem;letter-spacing:.5px;color:var(--accent-secondary,#94846a)}
