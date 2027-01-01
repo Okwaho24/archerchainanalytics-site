@@ -1,7 +1,44 @@
+:root {
+  --surface-deep: #11161d;
+  --surface-panel: #161e29;
+  --divider-line: #242f3e;
+  --accent-primary: #dcae3f;
+  --accent-highlight: #ffd166;
+  --accent-secondary: #7e8f9f;
+  --text-primary: #cfd6dd;
+}
+
 /* Top nav: spread items evenly across the full width on desktop. */
-@media (min-width:721px){.nav-container{justify-content:space-evenly}}
+@media (min-width: 721px) {
+  .nav-container {
+    justify-content: space-evenly;
+  }
+}
+
+/* Active route indicator in primary nav & dropdown */
+.nav-item.is-active,
+.nav-panel a.is-active {
+  color: var(--accent-primary);
+}
+.nav-item.is-active::before {
+  opacity: 1;
+}
 
 /* Billboard video between article paragraphs. */
-figure.billboard{margin:36px 0;padding:0}
-figure.billboard video{display:block;width:100%;height:auto;background:#000000;border:1px solid var(--accent-primary,#dcae3f)}
-figure.billboard figcaption{margin-top:10px;font-size:.75rem;letter-spacing:.5px;color:var(--accent-secondary,#7e8f9f)}
+figure.billboard {
+  margin: 36px 0;
+  padding: 0;
+}
+figure.billboard video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000000;
+  border: 1px solid var(--accent-primary, #dcae3f);
+}
+figure.billboard figcaption {
+  margin-top: 10px;
+  font-size: .75rem;
+  letter-spacing: .5px;
+  color: var(--accent-secondary, #7e8f9f);
+}
