@@ -46,4 +46,4 @@ Operating as a Saskatchewan sole proprietorship · BIN `754975035` · GST/HST `7
 
 ---
 
-*INEXORABILIS · Built in Canada*
+*Built in Canada*
